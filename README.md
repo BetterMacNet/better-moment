@@ -8,11 +8,14 @@ English · [Chinese](README.zh-CN.md)
 
 Better Moment helps you make room in a crowded photo library without handing over the memories. It groups duplicates and similar shots, surfaces blurry photos and screenshots, and lets you compare photos, review videos, and decide what stays. Nothing is deleted before you confirm it.
 
-The current App Store release supports iPhone and iPad with iOS 18 / iPadOS 18 or later.
+The current App Store release supports iPhone and iPad with iOS 18 / iPadOS 18 or later (v1.0.11), alongside macOS (v1.0.3).
 
-## Learn more
+## Usage guides & links
 
+- [App Store](https://apps.apple.com/app/id6810040040)
 - [Product page](https://bettermac.net/en/products/better-moment/)
+- [Quick start guide](https://bettermac.net/en/products/better-moment/quick-start/)
+- [Compare similar photos & videos](https://bettermac.net/en/products/better-moment/compare-similar-photos-and-videos/)
 - [Support](https://bettermac.net/en/support/better-moment/)
 - [Privacy policy](https://bettermac.net/en/privacy/better-moment/)
 - [BetterMac](https://bettermac.net/)
@@ -30,22 +33,22 @@ The current App Store release supports iPhone and iPad with iOS 18 / iPadOS 18 o
 Better Moment is built around a simple promise: recommendations are not deletions.
 
 1. Review groups one at a time, or browse other categories in a grid.
-2. Keep what matters and mark the rest for review.
-3. Change your mind in Pending, with drafts saved automatically.
+2. Inspect the suggested best shot and tap **Keep only this** to send the rest to Pending.
+3. Change your mind in Pending anytime, with drafts saved automatically.
 4. Confirm the final selection before Photos moves anything to Recently Deleted.
 
 Favorites and the last remaining photo in a group are protected. Photos you keep are never touched.
 
 ## Screenshots
 
-### iPhone · English
+### iPhone · English (v1.0.11)
 
 | | | |
 |---|---|---|
-| ![Better Moment library](screenshots/en/01-library.webp) | ![Better Moment results](screenshots/en/02-results.webp) | ![Better Moment compare](screenshots/en/03-compare.webp) |
-| Library overview | Organized results | Compare and keep |
-| ![Better Moment video review](screenshots/en/04-video.webp) | ![Better Moment pending](screenshots/en/05-pending.webp) | ![Better Moment confirmation](screenshots/en/06-confirm.webp) |
-| Browse videos | Review pending items | Confirm removal |
+| ![Better Moment compare best shot](screenshots/en/01-compare.webp) | ![Better Moment similar results](screenshots/en/02-results.webp) | ![Better Moment library overview](screenshots/en/03-library.webp) |
+| Best shot suggested · Keep only this | Similar photos grouped | Library storage overview |
+| ![Better Moment video review](screenshots/en/04-video.webp) | ![Better Moment pending queue](screenshots/en/05-pending.webp) | |
+| Review videos | Pending queue before confirmation | |
 
 ## Privacy first
 
@@ -53,7 +56,7 @@ Photo analysis is designed to run on your device with Apple's frameworks. Better
 
 ## Platforms
 
-Better Moment is currently available for iPhone and iPad. Check the [official product page](https://bettermac.net/en/products/better-moment/) for current availability and requirements.
+Better Moment is available on the App Store for iPhone and iPad (v1.0.11) and macOS (v1.0.3). Check the [official product page](https://bettermac.net/en/products/better-moment/) for current availability and requirements.
 
 ## About this repository
 

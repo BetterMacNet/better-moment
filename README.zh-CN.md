@@ -8,13 +8,16 @@
 
 Better Moment 帮你整理拥挤的照片图库，同时把决定权留在自己手里。它会归组重复和相似照片，找出模糊照片与截图，让你逐组比较照片、检查视频，再决定哪些应该保留。未经确认，不会删除任何照片。
 
-当前 App Store 版本支持运行 iOS 18 / iPadOS 18 或更高版本的 iPhone 和 iPad。
+当前 App Store 版本支持运行 iOS 18 / iPadOS 18 或更高版本的 iPhone 和 iPad（v1.0.11），同时提供 macOS 版本（v1.0.3）。
 
-## 了解更多
+## 使用指南与链接
 
-- [产品页](https://bettermac.net/en/products/better-moment/)
-- [支持中心](https://bettermac.net/en/support/better-moment/)
-- [隐私政策](https://bettermac.net/en/privacy/better-moment/)
+- [App Store](https://apps.apple.com/app/id6810040040)
+- [产品页](https://bettermac.net/products/better-moment/)
+- [快速上手指南](https://bettermac.net/products/better-moment/quick-start/)
+- [相似照片对比与视频整理](https://bettermac.net/products/better-moment/compare-similar-photos-and-videos/)
+- [支持中心](https://bettermac.net/support/better-moment/)
+- [隐私政策](https://bettermac.net/privacy/better-moment/)
 - [BetterMac 官网](https://bettermac.net/)
 
 ## 它能帮你找出什么
@@ -30,30 +33,30 @@ Better Moment 帮你整理拥挤的照片图库，同时把决定权留在自己
 Better Moment 只有一个简单的承诺：建议不是删除。
 
 1. 逐组检查相似和重复照片，也可以用网格浏览其他分类。
-2. 保留重要的，把其余内容标记为待处理。
-3. 在「待处理」中随时改主意，草稿会自动保存。
-4. 最后确认选择后，「照片」才会把内容移到「最近删除」。
+2. 查看每组建议保留的最佳照片，一键点「只留这张」将其余移入「待删清单」。
+3. 在「待删清单」中随时改主意或撤回，草稿会自动保存。
+4. 最后确认选择后，系统「照片」才会把内容移到「最近删除」。
 
 收藏的照片和每组最后一张始终受保护。你选择保留的照片不会被动过。
 
 ## 截图
 
-### iPhone · 简体中文
+### iPhone · 简体中文（v1.0.11）
 
 | | | |
 |---|---|---|
-| ![Better Moment 图库](screenshots/zh-Hans/01-library.webp) | ![Better Moment 结果](screenshots/zh-Hans/02-results.webp) | ![Better Moment 对比](screenshots/zh-Hans/03-compare.webp) |
-| 图库概览 | 整理后的结果 | 对比并保留 |
-| ![Better Moment 视频整理](screenshots/zh-Hans/04-video.webp) | ![Better Moment 待处理](screenshots/zh-Hans/05-pending.webp) | ![Better Moment 确认删除](screenshots/zh-Hans/06-confirm.webp) |
-| 浏览视频 | 检查待处理项目 | 确认移除 |
+| ![Better Moment 建议保留最佳与只留这张](screenshots/zh-Hans/01-compare.webp) | ![Better Moment 相似照片分组结果](screenshots/zh-Hans/02-results.webp) | ![Better Moment 图库占用总览](screenshots/zh-Hans/03-library.webp) |
+| 建议保留最佳 · 一键只留这张 | 相似照片分组 | 图库占用总览 |
+| ![Better Moment 视频整理](screenshots/zh-Hans/04-video.webp) | ![Better Moment 待删清单复核](screenshots/zh-Hans/05-pending.webp) | |
+| 浏览视频 | 待删清单复核与撤回 | |
 
 ## 隐私优先
 
-照片分析设计为使用 Apple 框架在设备端完成。Better Moment 不需要账号，也不会为了云端分析上传照片。当前产品详情请查看[隐私政策](https://bettermac.net/en/privacy/better-moment/)。
+照片分析设计为使用 Apple 框架在设备端完成。Better Moment 不需要账号，也不会为了云端分析上传照片。当前产品详情请查看[隐私政策](https://bettermac.net/privacy/better-moment/)。
 
 ## 支持平台
 
-Better Moment 当前面向 iPhone 和 iPad 提供。当前可用平台与系统要求请以[官方产品页](https://bettermac.net/en/products/better-moment/)为准。
+Better Moment 现已上线 App Store，支持 iPhone 与 iPad（v1.0.11）以及 macOS（v1.0.3）。当前可用平台与系统要求请以[官方产品页](https://bettermac.net/products/better-moment/)为准。
 
 ## 关于本仓库
 
